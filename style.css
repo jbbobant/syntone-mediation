@@ -148,7 +148,7 @@ nav ul li a:not(.btn-contact):hover { color:var(--primary-blue); }
     min-height:calc(88svh - var(--header-h));
     background:
         linear-gradient(160deg, rgba(10,16,50,0.72) 0%, rgba(56,76,255,0.38) 100%),
-        url('https://images.unsplash.com/photo-1573497620053-ea5300f94f21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80')
+        url('assets/accueil.webp')
         no-repeat center center/cover;
     background-color:#1b2156;
     position:relative; display:flex; align-items:center;
@@ -495,6 +495,22 @@ footer {
     padding:32px 0; text-align:center;
     font-size:0.88rem; border-top:1px solid rgba(255,255,255,0.05);
 }
+.footer-links { margin-top:8px; }
+.footer-links a { color:rgba(255,255,255,0.7); text-decoration:underline; text-underline-offset:3px; }
+.footer-links a:hover { color:var(--white); }
+
+/* =========================================================
+   PAGES LÉGALES
+   ========================================================= */
+.legal { padding-top:calc(var(--header-h) + var(--section-py)); }
+.legal .container { max-width:800px; }
+.legal h1 { font-size:clamp(1.8rem, 1.3rem + 2vw, 2.4rem); margin-bottom:32px; }
+.legal h2 { font-size:1.35rem; margin:36px 0 12px; }
+.legal h3 { font-size:1.1rem; margin:20px 0 6px; }
+.legal p, .legal ul { margin-bottom:12px; }
+.legal ul { list-style:disc; padding-left:22px; }
+.legal a { color:var(--primary-blue); text-decoration:underline; text-underline-offset:3px; }
+.legal mark { background:#fff0a8; color:var(--text-dark); padding:1px 4px; border-radius:3px; }
 
 /* =========================================================
    HOVER EFFECTS (pointer devices only — avoids sticky hover on touch)
